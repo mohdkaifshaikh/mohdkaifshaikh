@@ -1,59 +1,12 @@
 # Hi, I'm Mohammad Kaif 👋
 
-### Backend Developer | MERN Stack Developer | MCA Student
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer;MERN+Stack+Developer;MCA+Student)](https://git.io/typing-svg)
 
-I'm a passionate software developer focused on building scalable backend systems and full-stack web applications. Currently pursuing MCA and preparing for backend engineering internships.
+![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
 
----
-
-## 🚀 About Me
-
-* 🎓 MCA Student
-* 💻 MERN Stack Developer
-* 🔥 Backend Development Enthusiast
-* 🌱 Currently learning Next.js, Docker, SQL, Redis, and System Design
-* 🤖 Exploring AI Agents and AI-powered applications
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-* JavaScript
-* TypeScript
-* C
-
-### Frontend
-
-* React.js
-* Next.js
-* HTML5
-* CSS3
-* Tailwind CSS
-
-### Backend
-
-* Node.js
-* Express.js
-* REST APIs
-* Authentication & Authorization
-* JWT
-* OAuth
-
-### Database
-
-* MongoDB
-* Mongoose
-* SQL (Learning)
-
-### Tools
-
-* Git
-* GitHub
-* Postman
-* VS Code
-* Docker (Learning)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,git,github,docker" />
+</p>
 
 ---
 
@@ -90,9 +43,11 @@ Complete authentication backend supporting:
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohdkaifshaikh\&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohdkaifshaikh\&layout=compact)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=mohdkaifshaikh)](https://git.io/streak-stats)
 
 ---
 
@@ -109,6 +64,14 @@ Complete authentication backend supporting:
 
 ## 🤝 Connect With Me
 
-* LinkedIn: https://linkedin.com/in/mohd-kaif-shaikh
-* Email: mokaifshaikh0@gmail.com
+<p align="left">
+<a href="https://linkedin.com/in/mohd-kaif-shaikh">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:mokaifshaikh0@gmail.com">
+<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
+</a>
+</p>
+
 
