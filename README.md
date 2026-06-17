@@ -64,9 +64,9 @@ A production-style URL shortening service built using Node.js, Express, MongoDB,
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mohdkaifshaikh)](https://git.io/streak-stats)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=ecommerce)](https://github.com/mohdkaifshaikh/drobe)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=drobe)](https://github.com/mohdkaifshaikh/drobe)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=auth-system)](https://github.com/mohdkaifshaikh/url-shotener-backend)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=url-shotener-backend)](https://github.com/mohdkaifshaikh/url-shotener-backend)
 
 ---
 
