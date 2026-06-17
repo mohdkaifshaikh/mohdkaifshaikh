@@ -50,6 +50,8 @@ A production-style URL shortening service built using Node.js, Express, MongoDB,
 * Analytics Dashboard
 * Error Handling Middleware
 * Service-Repository Architecture
+  
+🔗 **Repository:** [www.github.com/mohdkaifshaikh/url-shortener-backend]
 
 ---
 
@@ -61,6 +63,10 @@ A production-style URL shortening service built using Node.js, Express, MongoDB,
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohdkaifshaikh\&layout=compact)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mohdkaifshaikh)](https://git.io/streak-stats)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=ecommerce)](https://github.com/mohdkaifshaikh/drobe)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=auth-system)](https://github.com/mohdkaifshaikh/url-shotener-backend)
 
 ---
 
