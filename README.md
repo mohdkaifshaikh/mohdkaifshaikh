@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer;MERN+Stack+Developer;MCA+Student)](https://git.io/typing-svg)
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
+![](https://komarev.com/ghpvc/?username=mohdkaifshaikh&color=blue)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,git,github,docker" />
@@ -11,6 +11,32 @@
 ---
 
 ## 📌 Featured Projects
+
+### 🛒 E-Commerce Platform
+
+A full-stack e-commerce application built using the MERN stack, designed to provide a seamless online shopping experience.
+
+#### ✨ Key Features
+
+* User Authentication & Authorization
+* Product Catalog Management
+* Product Search & Filtering
+* Shopping Cart Functionality
+* Wishlist Management
+* Order Placement & Tracking
+* Secure Payment Integration (Razorpay)
+* Admin Dashboard
+* Inventory Management
+* Responsive Design
+
+#### 🛠 Tech Stack
+
+`React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Razorpay`
+
+🔗 **Repository:** [www.github.com/mohdkaifshaikh/drobe]
+🌐 **Live Demo:** [https://mydrobe.vercel.app]
+
+---
 
 ### 🔗 URL Shortener
 
@@ -27,19 +53,6 @@ A production-style URL shortening service built using Node.js, Express, MongoDB,
 
 ---
 
-### 🔐 Authentication System
-
-Complete authentication backend supporting:
-
-* User Registration
-* Email Verification
-* Login & Logout
-* JWT Authentication
-* Password Reset
-* Profile Management
-* OAuth Integration
-
----
 
 ## 📈 GitHub Stats
 
