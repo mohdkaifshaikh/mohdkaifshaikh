@@ -66,7 +66,7 @@ A production-style URL shortening service built using Node.js, Express, MongoDB,
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=drobe)](https://github.com/mohdkaifshaikh/drobe)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=url-shotener-backend)](https://github.com/mohdkaifshaikh/url-shotener-backend)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mohdkaifshaikh&repo=url-shortener-backend)](https://github.com/mohdkaifshaikh/url-shortener-backend)
 
 ---
 
